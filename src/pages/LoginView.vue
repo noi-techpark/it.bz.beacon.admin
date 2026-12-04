@@ -27,6 +27,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     <div class="col-sm-6 pl-0 login-form-container text-center">
       <div class="row h-100 align-items-center">
         <form class="login-form col-sm p-0">
+          <div class="input row">
+            <div class="col-sm">
+              <div class="project-concluded" role="note" style="max-width: 380px; margin: 0 auto 24px; padding: 12px 16px; border-left: 4px solid #1A88B4; border-radius: 4px; background: #FFFFFF; color: #4d4f5c; text-align: left;">
+                <strong>Project concluded:</strong> For more info please write to <a href="mailto:help@opendatahub.com" style="color: #1A88B4; text-decoration: underline;">help@opendatahub.com</a>
+              </div>
+            </div>
+          </div>
           <div class="input row justify-content-center" v-show="hasError">
             <span class="col-sm alert alert-danger error-message" role="alert">
               Anmeldung fehlgeschlagen.
